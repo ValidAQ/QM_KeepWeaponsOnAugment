@@ -1,0 +1,11 @@
+{
+	"UniqueModName": "valid_QM_KeepWeaponsOnAugment",
+	"Assemblies": [
+		"QM_KeepWeaponsOnAugment.dll"
+	],
+	"Dependencies": [],
+    "SteamTags": [
+        "Quality of Life",
+        "0.9.9"
+    ]
+}
